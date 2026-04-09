@@ -5,10 +5,7 @@ document.getElementById("form").addEventListener("submit", function(e){
     const email = document.getElementById("email").value;
     const telefone = document.getElementById("telefone").value;
     const peso = document.getElementById("peso").value;
-    const sangue = document.getElementById("sangue").value;
     const idade = document.getElementById("idade").value;
-    const estado = document.getElementById("estado").value;
-    const cidade = document.getElementById("cidade").value;
 
     if (nome.lenght < 3) return alert("Nome Invalido");
     if (!email.includes("@")) return alert ("Email Invalido");

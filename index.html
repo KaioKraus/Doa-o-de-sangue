@@ -1,84 +1,93 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Doe Sangue</title>
 </head>
+
 <body>
 
     <!--Cabeçalho-->
     <header>
 
     </header>
-    
+
     <!--Principal-->
     <main>
-        
+
 
         <!--Formulario-->
         <form id="form">
 
-            <!--Nome-->
-            <label for="nome">Qual seu nome completo?</label><br>
-            <input type="text" id="nome" placeholder="Qual seu nome completo?" required><br>
+            <!--Div pra centralizar-->
+            <div class="meio">
 
-            <!--Email-->
-            <label for="email">Qual seu email?</label><br>
-            <input type="email" id="email" placeholder="Qual deu email?" required><br>
+                <div class="a">
 
-            <!--Idade-->
-            <label for="idade">Qual sua idade?</label><br>
-            <input type="number" id="idade" placeholder="Qual sua idade?" required><br>
+                    <!--Nome-->
+                    <label for="nome" class="nome">Qual seu nome completo?</label><br>
+                    <input type="text" id="nome" placeholder="Qual seu nome completo?" required><br>
 
-            <!--Peso-->
-            <label for="peso">Qual seu peso?</label><br>
-            <input type="number" id="peso" placeholder="Qual seu peso?" required><br>
+                    <!--Email-->
+                    <label for="email">Qual seu email?</label><br>
+                    <input type="email" id="email" placeholder="Qual deu email?" required><br>
 
-            <!--Tipo suanguineo-->
-            <label for="sangue">Qual seu tipo de sangue?</label><br>
-            <select name="sangue" id="sangue" required>
+                    <!--Idade-->
+                    <label for="idade">Qual sua idade?</label><br>
+                    <input type="number" id="idade" placeholder="Qual sua idade?" required><br>
 
-                <!--A+ -->
-                <option value="A+">A+</option><br>
+                    <!--Peso-->
+                    <label for="peso">Qual seu peso?</label><br>
+                    <input type="number" id="peso" placeholder="Qual seu peso?" required><br>
 
-                <!--A- -->
-                <option value="A-">A-</option><br>
+                    <!--Tipo suanguineo-->
+                    <label for="sangue">Qual seu tipo de sangue?</label><br>
+                    <select name="sangue" id="sangue" required>
 
-                <!--B+ -->
-                <option value="B+">B+</option><br>
+                        <!--A+ -->
+                        <option value="A+">A+</option><br>
 
-                <!--B- -->
-                <option value="B-">B-</option><br>
+                        <!--A- -->
+                        <option value="A-">A-</option><br>
 
-                <!--AB+ -->
-                <option value="AB+">AB+</option><br>
+                        <!--B+ -->
+                        <option value="B+">B+</option><br>
 
-                <!--AB- -->
-                <option value="AB-">AB-</option><br>
+                        <!--B- -->
+                        <option value="B-">B-</option><br>
 
-                <!--O+ -->
-                <option value="O+">O+</option><br>
+                        <!--AB+ -->
+                        <option value="AB+">AB+</option><br>
 
-                <!--O- -->
-                <option value="O-">O-</option><br>
-            </select><br>
+                        <!--AB- -->
+                        <option value="AB-">AB-</option><br>
 
-            <!--Telefone-->
-            <label for="telefone">Qual seu telefone?</label><br>
-            <input type="tel" id="telefone" placeholder="Qual seu telefone?" required><br>
+                        <!--O+ -->
+                        <option value="O+">O+</option><br>
 
-            <!--Cidade-->
-            <label for="cidade">Qual sua idade?</label><br>
-            <input type="number" id="idade" placeholder="Qual sua idade?" required><br>
+                        <!--O- -->
+                        <option value="O-">O-</option><br>
+                    </select><br>
 
-            <!--Estado-->
-            <label for="estado">Qual seu estado?</label><br>
-            <input type="text" id="estado" placeholder="Qual seu estado?" required><br>
+                    <!--Telefone-->
+                    <label for="telefone">Qual seu telefone?</label><br>
+                    <input type="tel" id="telefone" placeholder="Qual seu telefone?" required><br>
 
-            <!--Botão de enviar-->
-            <button id="botão">Enviar</button>
+                    <!--Cidade-->
+                    <label for="cidade">Qual sua idade?</label><br>
+                    <input type="number" id="idade" placeholder="Qual sua idade?" required><br>
+
+                    <!--Estado-->
+                    <label for="estado">Qual seu estado?</label><br>
+                    <input type="text" id="estado" placeholder="Qual seu estado?" required><br>
+
+                    <!--Botão de enviar-->
+                    <button id="botão">Enviar</button>
+                </div>
+            </div>
 
         </form>
     </main>
@@ -90,4 +99,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>

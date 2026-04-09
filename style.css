@@ -6,14 +6,17 @@
 
 body{
     height: 100vh;
-    background-color: rgb(255, 229, 229);
+    background-image: url(/assets/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
 }
 
 /*cabeçalho*/
 header{
     width: 100vw;
     height: 10vh;
-    background-color: rgb(230, 96, 96);
+    background-color: rgb(226, 68, 68);
 }
 
 /*principal*/
@@ -21,9 +24,46 @@ main{
     height: auto;
 }
 
-/*rodapé*/
-footer{
-    width: 100vw;
-    height: 10vh;
-    background-color: rgba(131, 23, 23, 0.568);
+.meio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a{
+    margin-top: 50px;
+}
+
+form{
+    width: 500px;
+    height: 750px;
+    background-color: rgba(226, 58, 58, 0.61);
+    border-radius: 20px;
+    margin-left: 50px;
+    margin-top: 50px;
+    font-size: 18px;
+}
+
+label{
+}
+
+input{
+    width: 300px;
+    padding: 7px;
+    margin: 10px 0;
+}
+
+select{
+    margin: 15px 0;
+}
+
+button{
+    width: 120px;
+    height: 50px;
+    padding: 5px;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-left: 100px;
+    background-color: rgb(255, 255, 255);
+    border: none;
 }

@@ -1,4 +1,29 @@
+/*foramatação*/
 *{
     padding: 0;
     margin: 0;
+}
+
+body{
+    height: 100vh;
+    background-color: rgb(255, 229, 229);
+}
+
+/*cabeçalho*/
+header{
+    width: 100vw;
+    height: 10vh;
+    background-color: rgb(230, 96, 96);
+}
+
+/*principal*/
+main{
+    height: auto;
+}
+
+/*rodapé*/
+footer{
+    width: 100vw;
+    height: 10vh;
+    background-color: rgba(131, 23, 23, 0.568);
 }
